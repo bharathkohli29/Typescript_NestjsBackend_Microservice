@@ -1,0 +1,1 @@
+# jscpd Tool Fixture
