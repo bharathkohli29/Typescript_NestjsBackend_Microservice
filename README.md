@@ -1,12 +1,12 @@
-# Typescript_NestjsBackend_Microservice (Branch: Typescript_4.9)
+# Typescript_NestjsBackend_Microservice (Branch: Typescript_5.4)
 
-Complete, runnable NestJS Backend Microservice built strictly with **TypeScript 4.9.5** syntax and compiler rules, deeply integrated with 19 tool-trigger fixtures operating on the actual NestJS application code in `src/`.
+Complete, runnable NestJS Backend Microservice built strictly with **TypeScript 5.4.5** syntax and compiler rules, deeply integrated with 19 tool-trigger fixtures operating on the actual NestJS application code in `src/`.
 
 ## Tech Stack & Compatibility
-- **Target Branch**: `Typescript_4.9`
-- **Language**: TypeScript `4.9.5` (pinned exact version)
-- **Framework**: NestJS `9.4.3` (`@nestjs/core`, `@nestjs/common`)
-- **CLI**: `@nestjs/cli` `9.5.0`
+- **Target Branch**: `Typescript_5.4`
+- **Language**: TypeScript `5.4.5` (pinned exact version)
+- **Framework**: NestJS `10.3.8` (`@nestjs/core`, `@nestjs/common`)
+- **CLI**: `@nestjs/cli` `10.3.2`
 - **Architecture**: Monolithic NestJS Microservice + 19 connected tools
 
 ## Connected Tool Architecture
@@ -25,7 +25,7 @@ Tools in `Tools/` directly analyze, test, scan, mutate, instrument, and parse th
 
 ## Validation Commands
 ```bash
-# Verify TypeScript 4.9.5 compiler
+# Verify TypeScript 5.4.5 compiler
 npx tsc --version
 
 # Run full project typechecking
