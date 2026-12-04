@@ -21,7 +21,7 @@
     "validate": "npm run typecheck && npm run build && npm run test:project && npm run test:tools"
   },
   "dependencies": {
-    "@nestjs/common": "^9.4.3",
+    "@nestjs/common": "^11.1.28",
     "@nestjs/core": "^9.4.3",
     "@nestjs/platform-express": "^9.4.3",
     "reflect-metadata": "^0.1.13",
